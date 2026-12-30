@@ -26,20 +26,10 @@ Neue Texte immer als Dreier-Satz anlegen:
 Eine weitere Sprache kostet: eine CSS-Zeile, ein Button, der Sprachcode in `LANGS` im
 Skript — und die Übersetzungen.
 
-## Vor dem Livegang ausfüllen
+## Impressum
 
-In `index.html` sind vier Felder als Platzhalter markiert — **jeweils dreimal**, im
-deutschen, englischen und türkischen Impressum-Block (jeweils mit `TODO`-Kommentar):
-
-| Feld | DE | EN | TR |
-| --- | --- | --- | --- |
-| Straße + Hausnummer | `[Straße Hausnummer]` | `[Street No.]` | `[Sokak No.]` |
-| PLZ + Ort | `[PLZ] Bochum` | `[Postcode] Bochum` | `[Posta kodu] Bochum` |
-| Telefon | `[Telefonnummer]` | `[Phone number]` | `[Telefon numarası]` |
-| USt-IdNr. | `[DE-USt-IdNr.]` | `[DE VAT ID]` | `[DE KDV No.]` |
-
-Kleinunternehmer nach § 19 UStG? Dann den Abschnitt „Umsatzsteuer" / „VAT" /
-„Katma değer vergisi" ersetzen durch: „Gemäß § 19 UStG wird keine Umsatzsteuer berechnet."
+Anschrift und USt-IdNr. stehen je einmal im deutschen, englischen und türkischen Block von
+`index.html`. Eine Änderung gehört in alle drei.
 
 Die englische und die türkische Fassung tragen den Hinweis, dass die deutsche rechtlich
 maßgeblich ist.
